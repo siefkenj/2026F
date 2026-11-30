@@ -103,17 +103,22 @@
   // The second derivative test for multivariable functions relies on the following theorem.
 
   #theorem(title: [Quadratic Approximation])[
-    Suppose $f:RR^n -> RR$ is twice differentiable and $arrow(p)$ is a critical point of $f$. Let
-    $Q$ be a quadratic approximation to $f$ at $arrow(p)$. //THEN,
+    Suppose $f:RR^n -> RR$ is twice differentiable. Let $Q$ be a quadratic approximation to $f$ at
+    $arrow(p)$. //THEN,
     // If a function $f$ is twice differentiable and $Q$ is a
     // quadratic approximation to $f$ at $arrow(p)$ *and* $arrow(p)$ is a critical point of $f$, then
 
     - If $Q$ has a *unique* max (or min) at $arrow(p)$, then $f$ has a unique *local* max (or min)
       at $arrow(p)$.
 
-    - If $Q$ has a *saddle* point at $arrow(p)$, then $f$ has a saddle point at $arrow(p)$.
+    - If $Q$ *does not* have a local max/min at $arrow(p)$, then $f$ does not have a local max/min
+      at $arrow(p)$.
 
     - *Otherwise*, we cannot draw a conclusion.
+
+    Additionally, if $Q$ has a saddle point at $arrow(p)$, then $f$ has a saddle point at
+    $arrow(p)$.
+
   ]
 
   Below $Q$ is a quadratic approximation to $f$ centered at $arrow(0)$.

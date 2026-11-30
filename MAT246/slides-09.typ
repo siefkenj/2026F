@@ -58,7 +58,7 @@
 )[
   #definition(title: [Definition 9.1])[
     Let $A$ and $B$ be sets. $A$ and $B$ have the *same cardinality* if there exists a *bijection*
-    between $A$ and $B$. In this case we write $"card"(A) = "card"(B)$.
+    between $A$ and $B$ or $A=B=emptyset$. In this case we write $"card"(A) = "card"(B)$.
   ]
 
   + Based on Definition 9.1, does it make sense to say "$"card"({1,2,3})$ is three"? Why or why not?
@@ -134,7 +134,8 @@
 
 #slide(title: [Comparing Cardinalities], num_prefix: auto)[
   #definition(title: [Definitions 9.13 and 9.16])[
-    If there is a *one-to-one* function $phi:A -> B$, we write #box[$"card"(A) <= "card"(B)$].
+    If there is a *one-to-one* function $phi:A -> B$ or if $A=emptyset$, we write
+    #box[$"card"(A) <= "card"(B)$].
 
     We write $"card"(A) < "card"(B)$ if $"card"(A) <= "card"(B)$ and $"card"(A) != "card"(B)$.
   ]
