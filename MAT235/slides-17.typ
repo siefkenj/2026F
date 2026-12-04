@@ -6,7 +6,7 @@
 
   + For each of the following situations, determine if it can be modeled by a function. If so, what
     is the *domain* and *codomain*?
-    - The elevation of a camp ground.
+    - The elevation of a campground.
     - The position of a bee.
     - The direction the wind is blowing.
     - Tax revenue that Canada collects.

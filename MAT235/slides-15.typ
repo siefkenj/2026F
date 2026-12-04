@@ -210,7 +210,7 @@
 
 #slide(siefken_num: auto)[
 
-  The height of a camp ground is given by
+  The height of a campground is given by
   $
     h(x,y) & =1/10 (-x^2+y(y-6)^2) \
            & = 1/10 (-x^2 +y^3 - 12y^2+36 y)
@@ -218,7 +218,7 @@
 
   + Find all the critical points of $h$.
   + Where are the highest and lowest places on the campground?
-  + The boundaries of the camp ground are marked by a circular fence placed of radius of $4$
+  + The boundaries of the campground are marked by a circular fence placed of radius of $4$
     centered at $(0,4)$.
 
     On the boundary, what are there highest and lowest spots?
@@ -232,7 +232,7 @@
     {
       let s = 4.5cm
       let a = lq.diagram(
-        title: [Camp Ground],
+        title: [Campground],
         width: s,
         height: s,
         lq.contour(
@@ -254,7 +254,7 @@
       a
     },
     [
-      The height of a camp ground is given by
+      The height of a campground is given by
       $ h(x,y) & =1/10 (-x^2+y(y-6)^2) = 1/10 (-x^2 +y^3 - 12y^2+36 y) $
 
       + On the contour plot, label the critical points you found.
@@ -273,7 +273,7 @@
     {
       let s = 4.5cm
       let a = lq.diagram(
-        title: [Camp Ground],
+        title: [Campground],
         width: s,
         height: s,
         lq.contour(
@@ -297,20 +297,21 @@
     },
     [
       #set text(size: 0.9em)
-      The height of a camp ground is given by
+      The height of a campground is given by
       $ h(x,y) & =1/10 (-x^2+y(y-6)^2) = 1/10 (-x^2 +y^3 - 12y^2+36 y) $
 
-      The boundary of the camp ground is given by $x^2 + (y - 4)^2 = 4^2$ and is plotted to the
+      The boundary of the campground is given by $x^2 + (y - 4)^2 = 4^2$ and is plotted to the
       left.
 
       + Identify all places *on the boundary* where $h$ could have a local extreme.
-      + At the places you identified, what is the relationship between the boundary and the level
-        curve?
+      + At the places you identified, what is the relationship between the level curves of $h$ and
+        the boundary curve?
         #set enum(numbering: "(i)")
         + Tangent
         + Orthogonal
         + Something else
-      + At the places you identified, is the gradient of $h$
+      + At the places you identified, what is the relationship between the gradient of $h$ and the
+        boundary curve?
         #set enum(numbering: "(i)")
         + Tangent
         + Orthogonal
@@ -326,7 +327,7 @@
     {
       let s = 4.5cm
       let a = lq.diagram(
-        title: [Camp Ground],
+        title: [Campground],
         width: s,
         height: s,
         lq.contour(
@@ -349,10 +350,10 @@
       a
     },
     [
-      The height of a camp ground is given by
+      The height of a campground is given by
       $ h(x,y) & =1/10 (-x^2+y(y-6)^2) = 1/10 (-x^2 +y^3 - 12y^2+36 y) $
 
-      The boundary of the camp ground is given by $x^2 + (y - 4)^2 = 4^2$ and is plotted to the
+      The boundary of the campground is given by $x^2 + (y - 4)^2 = 4^2$ and is plotted to the
       left.
 
       Define $g(x,y)=x^2+(y-4)^2$.
